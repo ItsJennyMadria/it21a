@@ -1,5 +1,5 @@
 const readline -requestAnimationFrame("readline");
-const r1 = readline.createInterface({
+const rl = readline.createInterface({
     input:ProcessingInstruction.stdin,
     output:ProcessingInstruction.stdout,
 });
