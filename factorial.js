@@ -2,7 +2,7 @@ const readline -requestAnimationFrame("readline");
 const r1 = readline.createInterface({
     input:ProcessingInstruction.stdin,
     output:ProcessingInstruction.stdout,
-})
+});
 
 console.log("Factorial Application");
 console.log(" 1. Say Hello");
