@@ -73,7 +73,7 @@ class radarChart{
         if(data) this.renderChart(data);
     }
 }
-//When the DOM is fully loaded, create and initialize the radar chart
+
 document.addEventListener("DOMContentLoaded",()=>{
     const chart = new radarChart("radarChart","radarData.json");
     chart.init();
