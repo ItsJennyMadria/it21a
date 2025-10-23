@@ -1,0 +1,19 @@
+{
+    "labels": ["Communication", "Teamwork", "Problem Solving", "Creativity", "Adaptability", "Leadership"],
+    "datasets": [
+        {
+            "label": "Person A",
+            "data": [80, 90, 70, 85, 75, 95],
+            "backgroundColor": "rgba(54, 162, 235, 0.2)",
+            "borderColor": "rgba(54, 162, 235, 1)",
+            "borderWidth": 5
+        },
+        {
+            "label": "Person B",
+            "data": [70, 80, 90, 75, 85, 80],
+            "backgroundColor": "rgba(255, 99, 132, 0.2)",
+            "borderColor": "rgba(255, 99, 132, 1)",
+            "borderWidth": 5
+        }
+    ]
+}
